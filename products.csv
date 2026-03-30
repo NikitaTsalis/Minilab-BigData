@@ -1,0 +1,21 @@
+product_id,product_name,category,price,stock
+1,Smart TV 43 Inch,Elektronik,4200000,12
+2,Headset Bluetooth,Elektronik,350000,40
+3,Powerbank 20000mAh,Elektronik,275000,35
+4,Laptop Gaming RTX,Elektronik,12500000,8
+5,Mouse Gaming RGB,Elektronik,200000,50
+6,Keyboard Mechanical,Elektronik,500000,30
+7,Blender Multifungsi,Dapur,500000,20
+8,Rice Cooker 2L,Dapur,400000,30
+9,Microwave Oven,Dapur,1200000,15
+10,Setrika Uap,Rumah Tangga,300000,25
+11,Vacuum Cleaner,Rumah Tangga,800000,18
+12,Dispenser Air,Rumah Tangga,700000,22
+13,Sepatu Lari Pria,Olahraga,550000,18
+14,Sepeda Gunung,Olahraga,3500000,10
+15,Matras Yoga,Olahraga,200000,40
+16,Tas Gunung 40L,Outdoor,450000,15
+17,Sleeping Bag Outdoor,Outdoor,250000,35
+18,Kompor Portable,Outdoor,150000,28
+19,Lampu Meja LED,Smart Home,150000,45
+20,Smart CCTV Camera,Smart Home,600000,12
